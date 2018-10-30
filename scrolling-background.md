@@ -22,8 +22,4 @@ and then finally within our update method
                                                                     
 }
 
-                                                           introducing the partical system
-// in this we are going to add some partical system in our hierarchy.
-// in a partical system we have one emitter which emits whole bunch of particals and also have ful control over the partical.
-// a partical system is a component that we add to a game object.
-// then we use modules to control the behaviour of our partical system.
+                                                          
