@@ -21,3 +21,9 @@ private void Die ()
 {
  AudioSource.PlayClipAtPoint (deathVFX, Camera.main.transform.position, deathSoundVolume);
 }
+// we need to play our audio clip firesound
+// now we find some problem using the transform.position as it produces the sound where our camera is.
+// but this makes a little problem as it gives a disturbance when the sound is being played.
+// so we use camera.main so that the effect of camear could not just disturb the loacation of oir sound effect.
+// at my current location which is the represernted by the current loacation of transform. 
+// as we don't want to play our audio at full sound so we want to play our audio so we can alter that in inspector.
