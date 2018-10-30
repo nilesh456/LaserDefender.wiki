@@ -27,3 +27,31 @@ private void Die ()
 // so we use camera.main so that the effect of camear could not just disturb the loacation of oir sound effect.
 // at my current location which is the represernted by the current loacation of transform. 
 // as we don't want to play our audio at full sound so we want to play our audio so we can alter that in inspector.
+private void Fire()
+{
+  below laser.getcomponemt
+  AudioSource.PlayClipAtPoint (shootSound, camera.main.transform.position, shootSoundVolume);
+}
+
+
+in playermovement.cs
+
+public AudioClip deathVFX;
+public [Range(0,1)] flaot deathSoundVolume;
+[SerializeField] AudioClip shootSound;
+[SerializeField] float shootSoundVolume;
+
+private void Die()
+{
+  Destroy(gameObject);
+  AudioSource.PlayClipAtPoint (deathVFX, Camera.main.transform.position, deathSoundVolume);
+  
+}
+
+
+IEnumerator FireContinuously ()
+{
+  below laser.getcomponent
+  AudioSource.PlayClipAtPoint (shootSound, camera.main.transform.position, shootSoundVolume);
+
+}
