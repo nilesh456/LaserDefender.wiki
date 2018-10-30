@@ -27,3 +27,16 @@ public void QuitRequest()
   Application.Quit ();
 	
 }
+// we have add the prefab on the button script which is add to inspector panel of any button we have added in our game scenes.
+// then we have to select editor and runtime.
+// then add the prefab of the levelmanager.
+// select the class which is suitable for the particular button.
+// then the button will behave as designed in the level manager.
+
+//now we have to pass the score the to the end screen so that if we get crashed in our game then we can just pass the score to the final screen to be updated.
+// and for that we have scorekeeper.Reset () method in our script that keeps track of the score which we want to show in the final screen.
+//  for that we are going to grap the score so that score is kept in the static variable.
+// static variable means that is kept in the class or the object.
+// so we are not going to keep the scorekeeper we create but we are going to keep it in the template for score keeper objects.
+// and we are going to use that score to display in the final scene. 
+// then we are going to reset it to zero.
