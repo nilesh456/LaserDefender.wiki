@@ -40,3 +40,28 @@ public void QuitRequest()
 // so we are not going to keep the scorekeeper we create but we are going to keep it in the template for score keeper objects.
 // and we are going to use that score to display in the final scene. 
 // then we are going to reset it to zero.
+in PlayerMovement.cs
+private void Die ()
+{
+  LevelManger man =  GameObject.Find("LevelManager").GetComponent<LevelManager>();               // find the level manager object
+                                                                                                 // we need to get component inside the level manger object which is level manager component.
+                                                                                                
+  man.LoadLevel("End Screen");
+
+}
+
+in ScoreKeeper.cs 
+// we have to just make the things to be static so that we can pass them from one scenes to another.
+// it does two things 
+ --- keeps the score in the scorekeeper even when there is no scorekeeper object instead of saving the score value against an instance of something 
+ --- we store it against the templates so the template itself keeps the track of the value as the class keeps track of the score.
+in ScoreDisplay.cs
+
+using UnityEngine.UI;
+
+void Start ()
+{
+  Text myText = GetComponent<Text>();
+  myText.text = ScoreKeeper.score.ToString ();
+  ScoreKeeper.Reset ();
+}
